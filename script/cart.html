@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cart • Shop Express</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+   <header>
+  <h1>Shop Express</h1>
+
+  <!-- Cart icon (only shows count on index where you have the sidebar) -->
+  <div class="cart-icon" onclick="toggleCart()">
+    🛒 <span id="cart-count">0</span>
+  </div>
+
+  <nav>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="login.html" id="loginLink">Login</a></li>
+      <li><a href="cart.html">Cart</a></li>
+      <li><a href="orders.html">Orders</a></li>
+      <li>
+        <a href="#" id="logoutLink"
+           onclick="event.preventDefault(); logout()"
+           style="display:none;">Logout</a>
+      </li>
+    </ul>
+  </nav>
+</header>
+
+
+
+    <main>
+        <section class="cart">
+            <div class="cart-header">
+                <h2>Your Cart</h2>
+            </div>
+
+            <ul id="cart-items"></ul>
+
+            <div class="cart-summary">
+                <h3>Total: $<span id="total">0.00</span></h3>
+                <button id="checkout" type="button" onclick="checkout(event)">
+  Proceed to Checkout
+</button>
+
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+    <script>
+        // Force a render when this page loads
+        document.addEventListener('DOMContentLoaded', () => {
+            if (document.getElementById('cart-items')) renderCart();
+        });
+    </script>

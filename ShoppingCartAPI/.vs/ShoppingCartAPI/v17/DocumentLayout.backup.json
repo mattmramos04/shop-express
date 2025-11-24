@@ -1,0 +1,170 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\LENOVO\\Downloads\\ShoppingCartAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{920F9DAF-E499-45E6-A664-3909917A33FD}|ShoppingCartAPI\\ShoppingCartAPI.csproj|c:\\users\\lenovo\\downloads\\shoppingcartapi\\shoppingcartapi\\data\\seedadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{920F9DAF-E499-45E6-A664-3909917A33FD}|ShoppingCartAPI\\ShoppingCartAPI.csproj|solutionrelative:shoppingcartapi\\data\\seedadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{920F9DAF-E499-45E6-A664-3909917A33FD}|ShoppingCartAPI\\ShoppingCartAPI.csproj|c:\\users\\lenovo\\downloads\\shoppingcartapi\\shoppingcartapi\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{920F9DAF-E499-45E6-A664-3909917A33FD}|ShoppingCartAPI\\ShoppingCartAPI.csproj|solutionrelative:shoppingcartapi\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{920F9DAF-E499-45E6-A664-3909917A33FD}|ShoppingCartAPI\\ShoppingCartAPI.csproj|c:\\users\\lenovo\\downloads\\shoppingcartapi\\shoppingcartapi\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{920F9DAF-E499-45E6-A664-3909917A33FD}|ShoppingCartAPI\\ShoppingCartAPI.csproj|solutionrelative:shoppingcartapi\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{920F9DAF-E499-45E6-A664-3909917A33FD}|ShoppingCartAPI\\ShoppingCartAPI.csproj|c:\\users\\lenovo\\downloads\\shoppingcartapi\\shoppingcartapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{920F9DAF-E499-45E6-A664-3909917A33FD}|ShoppingCartAPI\\ShoppingCartAPI.csproj|solutionrelative:shoppingcartapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{920F9DAF-E499-45E6-A664-3909917A33FD}|ShoppingCartAPI\\ShoppingCartAPI.csproj|c:\\users\\lenovo\\downloads\\shoppingcartapi\\shoppingcartapi\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{920F9DAF-E499-45E6-A664-3909917A33FD}|ShoppingCartAPI\\ShoppingCartAPI.csproj|solutionrelative:shoppingcartapi\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{920F9DAF-E499-45E6-A664-3909917A33FD}|ShoppingCartAPI\\ShoppingCartAPI.csproj|c:\\users\\lenovo\\downloads\\shoppingcartapi\\shoppingcartapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{920F9DAF-E499-45E6-A664-3909917A33FD}|ShoppingCartAPI\\ShoppingCartAPI.csproj|solutionrelative:shoppingcartapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{920F9DAF-E499-45E6-A664-3909917A33FD}|ShoppingCartAPI\\ShoppingCartAPI.csproj|c:\\users\\lenovo\\downloads\\shoppingcartapi\\shoppingcartapi\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{920F9DAF-E499-45E6-A664-3909917A33FD}|ShoppingCartAPI\\ShoppingCartAPI.csproj|solutionrelative:shoppingcartapi\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{920F9DAF-E499-45E6-A664-3909917A33FD}|ShoppingCartAPI\\ShoppingCartAPI.csproj|c:\\users\\lenovo\\downloads\\shoppingcartapi\\shoppingcartapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{920F9DAF-E499-45E6-A664-3909917A33FD}|ShoppingCartAPI\\ShoppingCartAPI.csproj|solutionrelative:shoppingcartapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{920F9DAF-E499-45E6-A664-3909917A33FD}|ShoppingCartAPI\\ShoppingCartAPI.csproj|c:\\users\\lenovo\\downloads\\shoppingcartapi\\shoppingcartapi\\models\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{920F9DAF-E499-45E6-A664-3909917A33FD}|ShoppingCartAPI\\ShoppingCartAPI.csproj|solutionrelative:shoppingcartapi\\models\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 182,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SeedAdmin.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\ShoppingCartAPI\\ShoppingCartAPI\\Data\\SeedAdmin.cs",
+              "RelativeDocumentMoniker": "ShoppingCartAPI\\Data\\SeedAdmin.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\ShoppingCartAPI\\ShoppingCartAPI\\Data\\SeedAdmin.cs",
+              "RelativeToolTip": "ShoppingCartAPI\\Data\\SeedAdmin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T05:52:19.325Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\ShoppingCartAPI\\ShoppingCartAPI\\Program.cs",
+              "RelativeDocumentMoniker": "ShoppingCartAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\ShoppingCartAPI\\ShoppingCartAPI\\Program.cs",
+              "RelativeToolTip": "ShoppingCartAPI\\Program.cs",
+              "ViewState": "AgIAAGEAAAAAAAAAAAAowGgAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T04:38:12.951Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\ShoppingCartAPI\\ShoppingCartAPI\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "ShoppingCartAPI\\Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\ShoppingCartAPI\\ShoppingCartAPI\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "ShoppingCartAPI\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAwwDoAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T05:39:40.356Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\ShoppingCartAPI\\ShoppingCartAPI\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "ShoppingCartAPI\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\ShoppingCartAPI\\ShoppingCartAPI\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "ShoppingCartAPI\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T04:41:24.969Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\ShoppingCartAPI\\ShoppingCartAPI\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "ShoppingCartAPI\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\ShoppingCartAPI\\ShoppingCartAPI\\appsettings.Development.json",
+              "RelativeToolTip": "ShoppingCartAPI\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-20T04:36:01.954Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Payment.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\ShoppingCartAPI\\ShoppingCartAPI\\Models\\Payment.cs",
+              "RelativeDocumentMoniker": "ShoppingCartAPI\\Models\\Payment.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\ShoppingCartAPI\\ShoppingCartAPI\\Models\\Payment.cs",
+              "RelativeToolTip": "ShoppingCartAPI\\Models\\Payment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T00:35:06.148Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\ShoppingCartAPI\\ShoppingCartAPI\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "ShoppingCartAPI\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\ShoppingCartAPI\\ShoppingCartAPI\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "ShoppingCartAPI\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T00:33:32.175Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\ShoppingCartAPI\\ShoppingCartAPI\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "ShoppingCartAPI\\Controllers\\CartController.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\ShoppingCartAPI\\ShoppingCartAPI\\Controllers\\CartController.cs",
+              "RelativeToolTip": "ShoppingCartAPI\\Controllers\\CartController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T22:23:03.905Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Downloads\\ShoppingCartAPI\\ShoppingCartAPI\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "ShoppingCartAPI\\Controllers\\OrdersController.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Downloads\\ShoppingCartAPI\\ShoppingCartAPI\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "ShoppingCartAPI\\Controllers\\OrdersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T00:16:04.298Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

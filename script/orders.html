@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Orders • Shop Express</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <header>
+  <h1>Shop Express</h1>
+
+  <!-- Cart icon (only shows count on index where you have the sidebar) -->
+  <div class="cart-icon" onclick="toggleCart()">
+    🛒 <span id="cart-count">0</span>
+  </div>
+
+  <nav>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="login.html" id="loginLink">Login</a></li>
+      <li><a href="cart.html">Cart</a></li>
+      <li><a href="orders.html">Orders</a></li>
+      <li>
+        <a href="#" id="logoutLink"
+           onclick="event.preventDefault(); logout()"
+           style="display:none;">Logout</a>
+      </li>
+    </ul>
+  </nav>
+</header>
+
+
+
+  <main>
+    <section style="max-width:900px;margin:0 auto;">
+      <h2>My Orders</h2>
+      <div id="orders" class="orders-list"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", renderOrders);
+  </script>
+</body>
+</html>
